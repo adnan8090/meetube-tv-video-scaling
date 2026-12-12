@@ -1,0 +1,193 @@
+<div align="center">
+
+<img src=".github/assets/meetube/icon.png" width="96" alt="MeeTube TV app icon">
+
+# MeeTube TV
+
+**YouTube, made for the couch.**<br>
+A free YouTube app for Android TV, Google TV and Fire TV.<br>
+Clear glass, no ads, and videos that start the moment you press OK.
+
+[![Latest release](https://img.shields.io/github/v/release/yashoncode/meetube-tv?label=download&color=0e75b6)](https://github.com/yashoncode/meetube-tv/releases/latest)
+![Android 4.2+](https://img.shields.io/badge/Android-4.2%2B-3ddc84?logo=android&logoColor=white)
+[![License: GPL-3.0](https://img.shields.io/github/license/yashoncode/meetube-tv?color=e8743b)](LICENSE)
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/yashwynth)
+
+### [⬇ Download MeeTube TV](#install)
+
+[What's new](https://github.com/yashoncode/meetube-tv/releases/latest) · [All changes](CHANGELOG.md) · [On a phone? Get MeeTube](#meetube-for-your-phone)
+
+<img src=".github/assets/meetube/tv_home.jpg" width="49%" alt="Home: the sidebar as a slim icon rail, the chips and the clock in one glass bar">
+<img src=".github/assets/meetube/tv_player.jpg" width="49%" alt="The player: the title at the top, the buttons in one row at the bottom">
+<img src=".github/assets/meetube/tv_shorts_player.jpg" width="49%" alt="A short in a rounded 9:16 card, its colors glowing around it">
+<img src=".github/assets/meetube/tv_search.jpg" width="49%" alt="Search: a glass search bar and filter pills for All, Videos, Shorts, Live, Channels, Playlists and Movies">
+
+</div>
+
+> [!NOTE]
+> MeeTube TV is an independent, unofficial app. It is not affiliated with, endorsed by, or connected to Google or YouTube.
+
+## Install
+
+On Google TV and Android TV, with the free Downloader app:
+
+1. On your TV, install **Downloader** by AFTVnews from the Google Play Store.
+2. Open Downloader, enter the code **1355347** and press **Go**. It always gets the latest MeeTube TV.
+3. When the download ends, press **Install**. The first time, Android asks you to allow installs from Downloader: turn it on, go back and press **Install** again.
+4. Open MeeTube TV. Sign in with a code to see your subscriptions, or skip that.
+
+No Downloader? Open [aftv.news/1355347](http://aftv.news/1355347) in any browser on the TV, or download the APK from the [latest release](https://github.com/yashoncode/meetube-tv/releases/latest):
+
+| Your TV | APK |
+|:--|:--|
+| Every Android TV and Google TV | [MeeTubeTV_2.0.0_universal.apk](https://github.com/yashoncode/meetube-tv/releases/download/tv-v2.0.0/MeeTubeTV_2.0.0_universal.apk) |
+
+Updates: MeeTube TV finds its new versions and installs them (Settings, About, Update). Already on 1.x? It updates to 2.0.0 by itself, and your account comes over without a new code.
+
+## New in 2.0.0
+
+A new app, rebuilt from the ground up. Your account comes over from 1.x by itself.
+
+- **Your own look:** themes, fonts, backgrounds and a clock in your style. The MeeTube theme takes the colours of the video in focus.
+- **A floating glass sidebar** on every screen, with History, Watch later and Playlists of their own.
+- **Voice search** from a mic key on the Search keyboard, and a coloured glow as Search opens.
+- **SponsorBlock asks first:** a notice shows while a sponsor part plays, and OK skips it.
+- **Full screen Shorts** with Auto scroll, plus an equalizer, spatial sound and picture in picture.
+
+See every change in the [changelog](CHANGELOG.md).
+
+<p align="center">
+<img src=".github/assets/meetube/tv_shorts_grid.jpg" width="49%" alt="The Shorts grid, the focused short lifted with a glowing ring">
+<img src=".github/assets/meetube/tv_subscriptions.jpg" width="49%" alt="Subscriptions: every channel as a round avatar">
+</p>
+
+## What MeeTube TV does
+
+<table>
+<tr>
+<td width="50%"><img src=".github/assets/meetube/tv_home.jpg" alt="Home"></td>
+<td width="50%">
+
+### Glass, made for the couch
+Closed, the sidebar stays as a slim rail of icons and slides open as one smooth piece. The top buttons, the Home chips and the clock share one glass bar, and the card you're on lifts with a soft white ring.
+
+</td>
+</tr>
+<tr>
+<td><img src=".github/assets/meetube/tv_player.jpg" alt="The player"></td>
+<td>
+
+### Press OK, and it plays
+Rest on a video and MeeTube TV gets it ready, so it starts in about a second, even on a 1 GB TV. The title sits at the top and every button in one row at the bottom.
+
+</td>
+</tr>
+<tr>
+<td><img src=".github/assets/meetube/tv_shorts_player.jpg" alt="Shorts"></td>
+<td>
+
+### Shorts, done right
+Each short plays in a rounded 9:16 card with its colors glowing around it. Up and down move between them, and OK pauses.
+
+</td>
+</tr>
+<tr>
+<td><img src=".github/assets/meetube/tv_search.jpg" alt="Search"></td>
+<td>
+
+### Find it fast
+Type or say what you want. Pills across the top narrow the results to Videos, Shorts, Live, Channels, Playlists or Movies, and they line up in rows below.
+
+</td>
+</tr>
+<tr>
+<td><img src=".github/assets/meetube/tv_sports.jpg" alt="Sports"></td>
+<td>
+
+### Something for everyone
+Music, Sports, Gaming, News, Kids and LIVE sit right next to Home, one click away.
+
+</td>
+</tr>
+<tr>
+<td><img src=".github/assets/meetube/tv_subscriptions.jpg" alt="Subscriptions"></td>
+<td>
+
+### No account needed
+Watch without signing in. Or sign in with a code, and Subscriptions shows every channel as a round avatar.
+
+</td>
+</tr>
+</table>
+
+### And more
+
+| | |
+|---|---|
+| **No ads** | Ads are gone, and SponsorBlock skips sponsors, intros and "like and subscribe" reminders. |
+| **Real dislikes** | Return YouTube Dislike shows the real count, and DeArrow swaps clickbait titles and thumbnails. |
+| **AV1** | On TVs that support it, videos are about 30% smaller for the same picture, so they start sooner and stall less. |
+| **Light on your TV** | Built for 1 GB boxes, and quick to open after every update. |
+| **Remote, mouse or keyboard** | Made for the D-pad, and the mouse wheel scrolls too. |
+
+Every release is built and signed in public by [GitHub Actions](https://github.com/yashoncode/meetube-tv/actions/workflows/release-tv.yml) from this repo's source, so you can see how each APK was made.
+
+## Help out
+
+Bug reports and ideas are welcome in [Issues](https://github.com/yashoncode/meetube-tv/issues/new/choose).
+
+## MeeTube for your phone
+
+Want MeeTube on your phone too? Same idea, no ads, built for phones and tablets.
+
+<p align="center"><img src=".github/assets/meetube/phone_showcase.webp" width="100%" alt="MeeTube on a phone in seven cards: Watch (no ads, real dislikes), Synced lyrics (every line, right on time), Home (videos play as you scroll), Channels (posts, Shorts and live chat), YouTube mode (the look you know), Equalizer (tune how it sounds) and Offline (4K, smart and auto downloads)"></p>
+
+Get the APK from [MeeTube's Releases](https://github.com/yashoncode/meetube/releases/latest):
+
+| Your device | File |
+|:--|:--|
+| Most phones (64-bit) | `MeeTube_<version>_arm64-v8a.apk` |
+| Older phones (32-bit) | `MeeTube_<version>_armeabi-v7a.apk` |
+| Not sure | `MeeTube_<version>_universal.apk` |
+
+Android 5.1 or later. More on the phone app in [MeeTube's README](https://github.com/yashoncode/meetube#readme).
+
+## Build
+
+Node and JDK 17, then:
+
+```
+git clone https://github.com/yashoncode/meetube-tv.git
+npm ci && npm run build
+cd android && ./gradlew assembleRelease   # signed with keystore.properties if present
+# APK: android/app/build/outputs/apk/release/app-release.apk
+```
+
+Releases are made by pushing a `tv-vX.Y.Z` tag (`tv-vX.Y.Z-beta` for a beta) on `main`: [release-tv.yml](.github/workflows/release-tv.yml) builds the signed APK and publishes the release. A stable release commit also bumps [meetube_tv.json](meetube_tv.json), which the in-app updater reads. Developer notes are in [CLAUDE.md](CLAUDE.md).
+
+## Support MeeTube
+
+Behind every little feature are hours of my life, a few sleepless nights, and a lot of hope that someone out there finds it useful.
+
+❤️ If you love my work, buy me a coffee. ☕<br>
+If you don't, maybe buy me a tea? 🍵
+
+No pressure, though. I built this with love, not expectations. ❤️
+
+<p align="center"><a href="https://buymeacoffee.com/yashwynth"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000" alt="Buy me a coffee"></a></p>
+
+In India? Scan to send a coffee (or a chai) over UPI (`yashwynth@slc`):
+
+<p align="center"><img src=".github/assets/meetube/upi-qr.jpeg" width="240" alt="UPI QR code for yashwynth@slc"></p>
+
+A star on GitHub or sharing MeeTube TV with a friend helps just as much. Thank you for using it! ❤️
+
+## Credits
+
+MeeTube TV uses [SponsorBlock](https://github.com/ajayyy/SponsorBlock), [DeArrow](https://github.com/ajayyy/DeArrow), [Return YouTube Dislike](https://returnyoutubedislike.com), [AiSList](https://github.com/Override92/AiSList)'s lists (CC BY-NC 4.0), AndroidX Media3 and OkHttp (Apache License 2.0), Thanks to [bolli-youtube](https://github.com/aktiwers/bolli-youtube), and the Roboto font (Apache License 2.0) with fonts under the SIL Open Font License 1.1.
+
+
+
+## License
+
+GPL-3.0, see [LICENSE](LICENSE).

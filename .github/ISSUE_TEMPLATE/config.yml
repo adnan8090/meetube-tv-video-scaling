@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: On a phone? MeeTube bugs and ideas
+    url: https://github.com/yashoncode/meetube/issues/new/choose
+    about: MeeTube for phones and tablets has its own tracker.
