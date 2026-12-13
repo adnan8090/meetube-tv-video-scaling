@@ -1038,6 +1038,37 @@ export class OwnPlayer {
                 self.onPage(page);
             },
             subtitles: function () { self.watch.panel.open(tr('Subtitles'), function () { return self.subtitleLines(); }); },
+videoScaling: function () {
+    self.watch.panel.open(tr('Aspect Ratio'), [
+        {
+            label: tr('Fit Original'),
+            chosen: prefs().videoScaling === 'fit',
+            back: true,
+            action: function () {
+                setPref('videoScaling', 'fit');
+                self.refit();
+            }
+        },
+        {
+            label: tr('Fill Screen (Crop)'),
+            chosen: prefs().videoScaling === 'fill',
+            back: true,
+            action: function () {
+                setPref('videoScaling', 'fill');
+                self.refit();
+            }
+        },
+        {
+            label: tr('Stretch'),
+            chosen: prefs().videoScaling === 'stretch',
+            back: true,
+            action: function () {
+                setPref('videoScaling', 'stretch');
+                self.refit();
+            }
+        }
+    ]);
+},
             settings: function () { self.settingsPanel(); },
             volume: function (level: number) {
                 self.setVolume(level, false);

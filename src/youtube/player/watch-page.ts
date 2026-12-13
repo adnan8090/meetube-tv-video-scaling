@@ -71,6 +71,7 @@ export interface WatchActions {
     playlist(): void;
     channel(page: Page): void;
     subtitles(): void;
+    videoScaling(): void;
     settings(): void;
     /** Sets the player's volume (0-100, with sound) */
     volume(level: number): void;
@@ -331,6 +332,7 @@ export class WatchPage {
         add(group, this.saveButton, function () { self.savePanel(); }, function () { return !!self.info; });
         // Last in the group, as on YouTube
         add(group, this.subtitlesButton, function () { self.actions.subtitles(); });
+        add(group, h('div', 'by-watch-button by-watch-pill', tr('Aspect Ratio')), function () { self.actions.videoScaling(); });
         right.appendChild(group);
         add(right, icon('settings', 'by-watch-button by-watch-icon'), function () { self.actions.settings(); });
         var m = metrics().watch;
