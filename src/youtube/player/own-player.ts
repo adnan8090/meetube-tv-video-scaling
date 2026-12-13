@@ -703,6 +703,7 @@ export class OwnPlayer {
      * playlist at the side leaves the pictures beside it (null: none there) */
     private fitShape = 0;
     private fitMode = '';
+    private fitZoom = 1;
     private fitted = false;
     private fitW = 0;
     private fitH = 0;
@@ -1039,35 +1040,18 @@ export class OwnPlayer {
             },
             subtitles: function () { self.watch.panel.open(tr('Subtitles'), function () { return self.subtitleLines(); }); },
 videoScaling: function () {
-    self.watch.panel.open(tr('Aspect Ratio'), [
-        {
-            label: tr('Fit Original'),
-            chosen: prefs().videoScaling === 'fit',
+    var levels = [100, 110, 120, 135, 150, 175, 200, 250, 300, 400, 500, 600, 800];
+    self.watch.panel.open(tr('Zoom'), levels.map(function (level) {
+        return {
+            label: level + '%',
+            chosen: prefs().videoZoom === level / 100,
             back: true,
             action: function () {
-                setPref('videoScaling', 'fit');
+                setPref('videoZoom', level / 100);
                 self.refit();
             }
-        },
-        {
-            label: tr('Fill Screen (Crop)'),
-            chosen: prefs().videoScaling === 'fill',
-            back: true,
-            action: function () {
-                setPref('videoScaling', 'fill');
-                self.refit();
-            }
-        },
-        {
-            label: tr('Stretch'),
-            chosen: prefs().videoScaling === 'stretch',
-            back: true,
-            action: function () {
-                setPref('videoScaling', 'stretch');
-                self.refit();
-            }
-        }
-    ]);
+        };
+    }));
 },
             settings: function () { self.settingsPanel(); },
             volume: function (level: number) {
@@ -1601,18 +1585,21 @@ videoScaling: function () {
         this.fitH = h;
         var shape = Math.round(w / h * 100);
         var mode = prefs().videoScaling || 'fit';
-        if (shape === this.fitShape && mode === this.fitMode && (!this.fitted || s.width)) {
+        var zoom = prefs().videoZoom || 1;
+        if (shape === this.fitShape && mode === this.fitMode && zoom === this.fitZoom && (!this.fitted || s.width)) {
             return;
         }
         this.fitShape = shape;
         this.fitMode = mode;
+        this.fitZoom = zoom;
         var room = this.besideRoom || this.chat.room();
-        // The element itself fills the room for crop/stretch; object-fit controls its pixels. Fit keeps the
-        // historical letterboxed element geometry for devices whose video layer ignores object-fit.
-        s.objectFit = mode === 'fill' ? 'cover' : mode === 'stretch' ? 'fill' : 'contain';
+        // Keep the picture proportional; zoom enlarges its box around the centre.
+        s.objectFit = mode === 'fill' ? 'cover' : 'contain';
         var at = this.shortsOn ? shortsBox(w, h) : mode === 'fit' ? pictureBox(w, h, room) || room : room;
         if (at) {
-            box(this.video, at.left, at.top, at.width, at.height);
+            var width = at.width * zoom;
+            var height = at.height * zoom;
+            box(this.video, at.left - (width - at.width) / 2, at.top - (height - at.height) / 2, width, height);
         } else if (this.fitted) {
             s.left = s.top = s.width = s.height = '';
         }
