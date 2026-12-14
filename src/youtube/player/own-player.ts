@@ -1600,6 +1600,7 @@ videoScaling: function () {
             var width = at.width * zoom;
             var height = at.height * zoom;
             box(this.video, at.left - (width - at.width) / 2, at.top - (height - at.height) / 2, width, height);
+            toast("Zoom " + Math.round(zoom * 100) + "% | Source " + Math.round(w) + "x" + Math.round(h) + " | Box " + Math.round(width) + "x" + Math.round(height), "info", undefined, 5000);
         } else if (this.fitted) {
             s.left = s.top = s.width = s.height = '';
         }
